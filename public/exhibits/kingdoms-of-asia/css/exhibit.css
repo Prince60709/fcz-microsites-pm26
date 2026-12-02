@@ -1,0 +1,16 @@
+#Mammals {
+    background-image: ;
+}
+
+#Asian-Small-Clawed-River-Otter {
+position: relative;
+text-align: center;
+color: white;
+}
+
+.Asian-Small-Clawed-River-Otter {
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
