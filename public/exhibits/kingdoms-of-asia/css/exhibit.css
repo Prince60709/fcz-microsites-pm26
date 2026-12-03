@@ -1,14 +1,16 @@
-#Mammals {
-    background-image: ;
+/*stylesheet*/
+
+body {
+    background-color: black;
 }
 
 #Asian-Small-Clawed-River-Otter {
 position: relative;
 text-align: center;
-color: white;
+color: rgb(255, 255, 255);
 }
 
-.Asian-Small-Clawed-River-Otter {
+.Asian-Small-Clawed-River-Otter-text {
     position: absolute;
     top: 90%;
     left: 50%;
