@@ -1,4 +1,7 @@
-.giant-gourami-page {
+.giant-gourami-page,
+.animal-dossier {
+    --animal-theme-bg: #dce8f8;
+    --animal-theme-heading: #4776b5;
     margin: 0;
     padding: 8px;
     overflow-x: hidden;
@@ -7,13 +10,27 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
+.animal-dossier.mammals-page {
+    --animal-theme-bg: #efdada;
+    --animal-theme-heading: #a33a3a;
+}
+
+.animal-dossier.birds-page {
+    --animal-theme-bg: #dce8d5;
+    --animal-theme-heading: #477844;
+}
+
 .giant-gourami-page *,
 .giant-gourami-page *::before,
-.giant-gourami-page *::after {
+.giant-gourami-page *::after,
+.animal-dossier *,
+.animal-dossier *::before,
+.animal-dossier *::after {
     box-sizing: border-box;
 }
 
-.giant-gourami-page .hero {
+.giant-gourami-page .hero,
+.animal-dossier .hero {
     position: relative;
     isolation: isolate;
     min-height: 200px;
@@ -22,7 +39,8 @@
     background: #14201e;
 }
 
-.giant-gourami-page .hero::after {
+.giant-gourami-page .hero::after,
+.animal-dossier .hero::after {
     position: absolute;
     z-index: -0;
     inset: 0;
@@ -31,7 +49,8 @@
     content: "";
 }
 
-.giant-gourami-page .hero-image {
+.giant-gourami-page .hero-image,
+.animal-dossier .hero-image {
     position: absolute;
     z-index: -1;
     inset: 0;
@@ -41,7 +60,8 @@
     object-position: center 46%;
 }
 
-.giant-gourami-page .hero h1 {
+.giant-gourami-page .hero h1,
+.animal-dossier .hero h1 {
     position: absolute;
     z-index: 1;
     top: 50%;
@@ -59,7 +79,8 @@
     transform: translate(-50%, -50%);
 }
 
-.giant-gourami-page .home-link {
+.giant-gourami-page .home-link,
+.animal-dossier .home-link {
     position: absolute;
     z-index: 1;
     top: 24px;
@@ -76,42 +97,51 @@
 }
 
 .giant-gourami-page .home-link:hover,
-.giant-gourami-page .home-link:focus-visible {
+.giant-gourami-page .home-link:focus-visible,
+.animal-dossier .home-link:hover,
+.animal-dossier .home-link:focus-visible {
     background: rgb(0 0 0 / 55%);
 }
 
-.giant-gourami-page .page-content {
+.giant-gourami-page .page-content,
+.animal-dossier .page-content {
     width: 100%;
     margin: 0 auto;
     padding: 12px 0 0;
 }
 
-.giant-gourami-page .overview {
+.giant-gourami-page .overview,
+.animal-dossier .overview {
     display: grid;
     grid-template-columns: 1.2fr 0.8fr 1.4fr 0.8fr 1.2fr;
     align-items: center;
     gap: 18px;
     padding: 24px;
     border-block: 12px solid #fff;
-    background: #dce8f8;
+    background: var(--animal-theme-bg);
 }
 
-.giant-gourami-page ul {
+.giant-gourami-page ul,
+.animal-dossier ul {
     margin: 0;
     padding-left: 1.15em;
 }
 
-.giant-gourami-page .overview-fact {
+.giant-gourami-page .overview-fact,
+.animal-dossier .overview-fact {
     font-size: 2.1rem;
     line-height: 1.45;
 }
 
 .giant-gourami-page .overview-fact li + li,
-.giant-gourami-page .text-panel li + li {
+.giant-gourami-page .text-panel li + li,
+.animal-dossier .overview-fact li + li,
+.animal-dossier .text-panel li + li {
     margin-top: 0.75em;
 }
 
-.giant-gourami-page .overview-image {
+.giant-gourami-page .overview-image,
+.animal-dossier .overview-image {
     display: block;
     width: 100%;
     aspect-ratio: 1;
@@ -120,17 +150,19 @@
     object-position: 96% 70%;
 }
 
-.giant-gourami-page .feature-image {
+.giant-gourami-page .feature-image,
+.animal-dossier .feature-image {
     display: block;
     width: 100%;
     height: clamp(200px, 42vw, 600px);
     margin: 20px 0 28px;
-    box-shadow: 0 16px 0 #dce8f8, 0 -16px 0 #dce8f8;
+    box-shadow: 0 16px 0 var(--animal-theme-bg), 0 -16px 0 var(--animal-theme-bg);
     object-fit: cover;
     object-position: center 81%;
 }
 
-.giant-gourami-page .conservation-section {
+.giant-gourami-page .conservation-section,
+.animal-dossier .conservation-section {
     position: relative;
     isolation: isolate;
     display: grid;
@@ -140,7 +172,8 @@
     margin-bottom: 18px;
 }
 
-.giant-gourami-page .conservation-image {
+.giant-gourami-page .conservation-image,
+.animal-dossier .conservation-image {
     display: block;
     width: 100%;
     height: auto;
@@ -149,50 +182,59 @@
     object-position: center;
 }
 
-.giant-gourami-page .text-panel {
+.giant-gourami-page .text-panel,
+.animal-dossier .text-panel {
     padding: 24px;
-    background: #dce8f8;
+    background: var(--animal-theme-bg);
 }
 
 .giant-gourami-page .conservation-panel,
-.giant-gourami-page .behavior-panel {
+.giant-gourami-page .behavior-panel,
+.animal-dossier .conservation-panel,
+.animal-dossier .behavior-panel {
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 
-.giant-gourami-page .conservation-panel {
+.giant-gourami-page .conservation-panel,
+.animal-dossier .conservation-panel {
     align-self: center;
     padding: clamp(9px, 1.3vw, 20px);
 }
 
-.giant-gourami-page .text-panel h2 {
+.giant-gourami-page .text-panel h2,
+.animal-dossier .text-panel h2 {
     margin: 0 0 12px;
-    color: #4776b5;
+    color: var(--animal-theme-heading);
     font-size: clamp(4.2rem, 2.7vw, 2.7rem);
     font-style: italic;
     font-weight: 600;
 }
 
-.giant-gourami-page .text-panel ul {
+.giant-gourami-page .text-panel ul,
+.animal-dossier .text-panel ul {
     font-size: 2.1rem;
     line-height: 1.5;
 }
 
-.giant-gourami-page .details-grid {
+.giant-gourami-page .details-grid,
+.animal-dossier .details-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px;
     margin-bottom: 18px;
-    border-block: 16px solid #dce8f8;
+    border-block: 16px solid var(--animal-theme-bg);
 }
 
-.giant-gourami-page .details-grid .text-panel {
+.giant-gourami-page .details-grid .text-panel,
+.animal-dossier .details-grid .text-panel {
     min-height: 100%;
     background: transparent;
 }
 
-.giant-gourami-page .behavior-section {
+.giant-gourami-page .behavior-section,
+.animal-dossier .behavior-section {
     position: relative;
     isolation: isolate;
     display: grid;
@@ -201,7 +243,8 @@
     gap: 18px;
 }
 
-.giant-gourami-page .behavior-image {
+.giant-gourami-page .behavior-image,
+.animal-dossier .behavior-image {
     display: block;
     width: 100%;
     height: auto;
@@ -211,317 +254,30 @@
     object-position: center;
 }
 
-.giant-gourami-page .behavior-panel {
+.giant-gourami-page .behavior-panel,
+.animal-dossier .behavior-panel {
     align-self: center;
     padding: clamp(9px, 1.3vw, 20px);
 }
 
 .giant-gourami-page .conservation-panel,
-.giant-gourami-page .behavior-panel {
+.giant-gourami-page .behavior-panel,
+.animal-dossier .conservation-panel,
+.animal-dossier .behavior-panel {
     position: relative;
     background: transparent;
 }
 
 .giant-gourami-page .conservation-panel::before,
-.giant-gourami-page .behavior-panel::before {
-    position: absolute;
-    z-index: -1;
-    inset-block: 0;
-    left: 50%;
-    width: 100vw;
-    background: #dce8f8;
-    content: "";
-    transform: translateX(-50%);
-}
-
-.animal-dossier  {
-    margin: 0;
-    padding: 8px;
-    overflow-x: hidden;
-    background: #f5f6f8;
-    color: #17202d;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-
-
-.animal-dossier *,
-.animal-dossier *::before,
-.animal-dossier *::after  {
-    box-sizing: border-box;
-}
-
-
-
-.animal-dossier .hero  {
-    position: relative;
-    isolation: isolate;
-    min-height: 200px;
-    height: min(46vw, 760px);
-    overflow: hidden;
-    background: #14201e;
-}
-
-
-
-.animal-dossier .hero::after  {
-    position: absolute;
-    z-index: -0;
-    inset: 0;
-    background: linear-gradient(90deg, rgb(0 0 0 / 44%), rgb(0 0 0 / 6%) 75%),
-        linear-gradient(0deg, rgb(0 0 0 / 25%), transparent 55%);
-    content: "";
-}
-
-
-
-.animal-dossier .hero-image  {
-    position: absolute;
-    z-index: -1;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 46%;
-}
-
-
-
-.animal-dossier .hero h1  {
-    position: absolute;
-    z-index: 1;
-    top: 50%;
-    left: 50%;
-    width: max-content;
-    max-width: calc(100% - 40px);
-    margin: 0;
-    color: #f6f2e8;
-    font-size: clamp(2.4rem, 7vw, 7.5rem);
-    font-weight: 400;
-    letter-spacing: 0.025em;
-    line-height: 1;
-    text-align: center;
-    text-transform: uppercase;
-    transform: translate(-50%, -50%);
-}
-
-
-
-.animal-dossier .home-link  {
-    position: absolute;
-    z-index: 1;
-    top: 24px;
-    left: 28px;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 12px;
-    border-radius: 6px;
-    background: rgb(0 0 0 / 24%);
-    color: #fff;
-    font-size: 1.9rem;
-    text-decoration: none;
-}
-
-
-
-.animal-dossier .home-link:hover,
-.animal-dossier .home-link:focus-visible  {
-    background: rgb(0 0 0 / 55%);
-}
-
-
-
-.animal-dossier .page-content  {
-    width: 100%;
-    margin: 0 auto;
-    padding: 12px 0 0;
-}
-
-
-
-.animal-dossier .overview  {
-    display: grid;
-    grid-template-columns: 1.2fr 0.8fr 1.4fr 0.8fr 1.2fr;
-    align-items: center;
-    gap: 18px;
-    padding: 24px;
-    border-block: 12px solid #fff;
-    background: #dce8f8;
-}
-
-
-
-.animal-dossier ul  {
-    margin: 0;
-    padding-left: 1.15em;
-}
-
-
-
-.animal-dossier .overview-fact  {
-    font-size: 2.1rem;
-    line-height: 1.45;
-}
-
-
-
-.animal-dossier .overview-fact li + li,
-.animal-dossier .text-panel li + li  {
-    margin-top: 0.75em;
-}
-
-
-
-.animal-dossier .overview-image  {
-    display: block;
-    width: 100%;
-    aspect-ratio: 1;
-    border-radius: 12px;
-    object-fit: cover;
-    object-position: 96% 70%;
-}
-
-
-
-.animal-dossier .feature-image  {
-    display: block;
-    width: 100%;
-    height: clamp(200px, 42vw, 600px);
-    margin: 20px 0 28px;
-    box-shadow: 0 16px 0 #dce8f8, 0 -16px 0 #dce8f8;
-    object-fit: cover;
-    object-position: center 81%;
-}
-
-
-
-.animal-dossier .conservation-section  {
-    position: relative;
-    isolation: isolate;
-    display: grid;
-    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
-    align-items: stretch;
-    gap: 18px;
-    margin-bottom: 18px;
-}
-
-
-
-.animal-dossier .conservation-image  {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 12px;
-    object-fit: cover;
-    object-position: center;
-}
-
-
-
-.animal-dossier .text-panel  {
-    padding: 24px;
-    background: #dce8f8;
-}
-
-
-
-.animal-dossier .conservation-panel,
-.animal-dossier .behavior-panel  {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-
-
-.animal-dossier .conservation-panel  {
-    align-self: center;
-    padding: clamp(9px, 1.3vw, 20px);
-}
-
-
-
-.animal-dossier .text-panel h2  {
-    margin: 0 0 12px;
-    color: #4776b5;
-    font-size: clamp(4.2rem, 2.7vw, 2.7rem);
-    font-style: italic;
-    font-weight: 600;
-}
-
-
-
-.animal-dossier .text-panel ul  {
-    font-size: 2.1rem;
-    line-height: 1.5;
-}
-
-
-
-.animal-dossier .details-grid  {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-    margin-bottom: 18px;
-    border-block: 16px solid #dce8f8;
-}
-
-
-
-.animal-dossier .details-grid .text-panel  {
-    min-height: 100%;
-    background: transparent;
-}
-
-
-
-.animal-dossier .behavior-section  {
-    position: relative;
-    isolation: isolate;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr);
-    align-items: stretch;
-    gap: 18px;
-}
-
-
-
-.animal-dossier .behavior-image  {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 3;
-    border-radius: 12px;
-    object-fit: cover;
-    object-position: center;
-}
-
-
-
-.animal-dossier .behavior-panel  {
-    align-self: center;
-    padding: clamp(9px, 1.3vw, 20px);
-}
-
-
-
-.animal-dossier .conservation-panel,
-.animal-dossier .behavior-panel  {
-    position: relative;
-    background: transparent;
-}
-
-
-
+.giant-gourami-page .behavior-panel::before,
 .animal-dossier .conservation-panel::before,
-.animal-dossier .behavior-panel::before  {
+.animal-dossier .behavior-panel::before {
     position: absolute;
     z-index: -1;
     inset-block: 0;
     left: 50%;
     width: 100vw;
-    background: #dce8f8;
+    background: var(--animal-theme-bg);
     content: "";
     transform: translateX(-50%);
 }
