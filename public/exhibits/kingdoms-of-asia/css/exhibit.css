@@ -16,3 +16,29 @@ color: rgb(255, 255, 255);
     left: 50%;
     transform: translate(-50%, -50%);
 }
+
+#Siamang {
+    position: relative;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.Siamang-text {
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#Asian-Small-Clawed-River-Otter {
+    position: relative;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.Asian-Small-Clawed-River-Otter-text {
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
