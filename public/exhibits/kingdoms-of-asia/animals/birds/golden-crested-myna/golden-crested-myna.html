@@ -5,27 +5,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="../../../css/exhibit.css">
+    <link rel="stylesheet" href="../../../css/exhibit.css?v=20261213-overvieworder1">
 </head>
 
 <body class="animal-dossier birds-page">
+        <nav class="animal-nav" aria-label="Animal categories">
+        <ul>
+            <li><a href="../../../index.html">Home</a></li>
+            <li class="has-dropdown">
+                <button class="animal-nav__trigger" type="button">Mammals</button>
+                <ul class="animal-nav__dropdown">
+                    <li><a href="../../../animals/mammals/asian-small-clawed-river-otter/asian-small-clawed-river-otter.html">Asian Small-Clawed River Otter</a></li>
+                    <li><a href="../../../animals/mammals/malayan-tapir/malayan-tapir.html">Malayan Tapir</a></li>
+                    <li><a href="../../../animals/mammals/malayan-tiger/malayan-tiger.html">Malayan Tiger</a></li>
+                    <li><a href="../../../animals/mammals/siamang/siamang.html">Siamang</a></li>
+                    <li><a href="../../../animals/mammals/sloth-bear/sloth-bear.html">Sloth Bear</a></li>
+                    <li><a href="../../../animals/mammals/sulawesi-babirusa/sulawesi-babirusa.html">Sulawesi Babirusa</a></li>
+                    <li><a href="../../../animals/mammals/sumatran-orangutan/sumatran-orangutan.html">Sumatran Orangutan</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <button class="animal-nav__trigger" type="button">Birds</button>
+                <ul class="animal-nav__dropdown">
+                    <li><a href="../../../animals/birds/chinese-hwamei/chinese-hwamei.html">Chinese Hwamei</a></li>
+                    <li><a href="../../../animals/birds/crested-wood-partridge/crested-wood-partridge.html">Crested Wood Partridge</a></li>
+                    <li><a href="../../../animals/birds/golden-crested-myna/golden-crested-myna.html" aria-current="page">Golden-Crested Myna</a></li>
+                    <li><a href="../../../animals/birds/green-naped-pheasant-pigeon/green-naped-pheasant-pigeon.html">Green-Naped Pheasant-Pigeon</a></li>
+                    <li><a href="../../../animals/birds/red-billed-leiothrix/red-billed-leiothrix.html">Red-Billed Leiothrix</a></li>
+                    <li><a href="../../../animals/birds/rhinoceros-hornbill/rhinoceros-hornbill.html">Rhinoceros Hornbill</a></li>
+                    <li><a href="../../../animals/birds/white-throated-ground-dove/white-throated-ground-dove.html">White-Throated Ground Dove</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <button class="animal-nav__trigger" type="button">Reptiles &amp; Fish</button>
+                <ul class="animal-nav__dropdown">
+                    <li><a href="../../../animals/reptiles-and-fish/giant-gourami/giant-gourami.html">Giant Gourami</a></li>
+                    <li><a href="../../../animals/reptiles-and-fish/komodo-dragon/komodo-dragon.html">Komodo Dragon</a></li>
+                    <li><a href="../../../animals/reptiles-and-fish/malaysian-giant-pond-turtle/malaysian-giant-pond-turtle.html">Malaysian Giant Pond Turtle</a></li>
+
+                </ul>
+            </li>
+        </ul>
+    </nav>
     <header class="hero">
-        <img class="hero-image" src="images/Golden_crowned_Myna.jpg" alt="Close up of a Golden-Crested Myna">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-            <ul>
-                <li><a href="../../../index.html">Kingdoms of Asia</a></li>
-                <li aria-current="page">Golden-Crested Myna</li>
-            </ul>
-        </nav>
+        <img class="hero-image" src="images/golden-crowned-myna.jpg" alt="Close up of a Golden-Crested Myna">
+        
         <!-- Sources: https://datazone.birdlife.org/species/factsheet/golden-crested-myna-ampeliceps-coronatus -->
         <h1> Golden-Crested Myna </h1>
         <p class="scientific-name"><i>Ampeliceps coronatus</i></p>
     </header>
 
+    
+
     <main class="page-content">
         <section class="overview">
-            <!-- Sources: https://datazone.birdlife.org/species/factsheet/golden-crested-myna-ampeliceps-coronatus -->
-            <ul class="overview-fact">
+            <div class="overview-facts">
+                <!-- Sources: https://datazone.birdlife.org/species/factsheet/golden-crested-myna-ampeliceps-coronatus -->
+                <!-- Sources: https://datazone.birdlife.org/species/factsheet/golden-crested-myna-ampeliceps-coronatus -->
+                <!-- Sources: https://datazone.birdlife.org/species/factsheet/golden-crested-myna-ampeliceps-coronatus -->
+                <ul class="overview-fact">
 
         
             <li> <strong> Common Names: </strong> Golden-crested myna, golden-crested mynah, Ampeliceps coronatus. </li>
@@ -39,9 +77,7 @@
         
 
     </ul>
-            <img class="overview-image" src="images/Myna%20air.jpg" alt="Golden-Crested Myna flying in the sky">
-            <!-- Sources: https://datazone.birdlife.org/species/factsheet/golden-crested-myna-ampeliceps-coronatus -->
-            <ul class="overview-fact">
+                <ul class="overview-fact">
 
         
             <li> <strong> Range: </strong> Northeastern India and parts of Southeast Asia, including Myanmar, southern China, Thailand, Laos, Cambodia, and Vietnam. </li>
@@ -52,10 +88,7 @@
         
 
     </ul>
-            <img class="overview-image"
-        src="images/Myna%20aura.jpg" alt="Golden-Crested Myna on a tree branch">
-            <!-- Sources: https://datazone.birdlife.org/species/factsheet/golden-crested-myna-ampeliceps-coronatus -->
-            <ul class="overview-fact">
+                <ul class="overview-fact">
 
         
             <li> <strong> Size & Weight: </strong> About 7.5-8.5 inches long; 2.7-3.5 oz (78-99 g). </li>
@@ -64,13 +97,19 @@
         
 
     </ul>
+            </div>
+            <div class="overview-images">
+                <img class="overview-image" src="images/myna-air.jpg" alt="Golden-Crested Myna flying in the sky">
+                <img class="overview-image"
+        src="images/myna-aura.jpg" alt="Golden-Crested Myna on a tree branch">
+            </div>
         </section>
 
-        <img class="feature-image" src="images/Myna%20bucket.jpg" alt="Golden-Crested Myna standing on a bucket attached to a tree" style="object-position: center 25%;">
+        <img class="feature-image image-focus-upper-middle" src="images/myna-bucket.jpg" alt="Golden-Crested Myna standing on a bucket attached to a tree">
 
         <section class="conservation-section">
-            <img class="conservation-image"
-        src="images/Myna%20on%20rock.jpg" alt="Golden-Crested Myna on a rock">
+            <img class="conservation-image image-focus-upper"
+        src="images/myna-on-rock.jpg" alt="Golden-Crested Myna on a rock">
             <article class="text-panel conservation-panel">
                 <!-- Sources: https://datazone.birdlife.org/species/factsheet/golden-crested-myna-ampeliceps-coronatus -->
                     <h2> Predators & Conservation </h2>
@@ -167,10 +206,17 @@
                     </ul>
             </article>
             <img class="behavior-image"
-        src="images/Myna%20on%20tree.jpg" alt="Golden-Crested Myna in a tree">
+        src="images/myna-on-tree.jpg" alt="Golden-Crested Myna in a tree">
         </section>
     </main>
-    <footer></footer>
+    <footer class="site-footer">
+        <img class="site-footer__logo" src="../../../assets/images/fcz-logo-cmyk-4.png" alt="Fresno Chaffee Zoo logo">
+        <h2>Fresno Chaffee Zoo</h2>
+        <address>894 West Belmont Ave.<br>Fresno, California 93728</address>
+        <p class="site-footer__phone">5594985910</p>
+        <p class="site-footer__copyright">&copy; 2026 Ethan Marina</p>
+    </footer>
+
 </body>
 
 </html>
